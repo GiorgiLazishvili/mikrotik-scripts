@@ -1,2 +1,10 @@
-# mikrotik-scripts
-backup/ firewall/ monitoring/ vpn/ automation/
+# MikroTik Scripts Collection
+
+Professional MikroTik scripts for:
+- Backup automation
+- Firewall protection
+- Monitoring
+- VPN setup
+- Infrastructure tasks
+
+Author: Giorgi Lazishvili
